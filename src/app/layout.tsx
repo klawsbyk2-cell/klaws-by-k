@@ -1,4 +1,5 @@
-﻿import type { Metadata } from 'next';
+import type { Metadata } from 'next';
+import Script from 'next/script';
 import './globals.css';
 import { ToastProvider } from '@/context/ToastContext';
 import AnnouncementBar from '@/components/layout/AnnouncementBar';
@@ -59,6 +60,17 @@ export default function RootLayout({
           <main className="flex-grow">{children}</main>
           <Footer />
         </ToastProvider>
+        <Script
+          id="formsly-embed-ymhvq6mh"
+          src="https://app.forms.ly/embed.js"
+          strategy="afterInteractive"
+          data-formsly-id="ymhvq6mh"
+          data-formsly-mode="popover"
+          data-formsly-position="right"
+          data-formsly-color="#33272B"
+          data-formsly-label="Enquire Now"
+          data-formsly-pass-params=""
+        />
       </body>
     </html>
   );
